@@ -1,6 +1,6 @@
 # Talleres de Lógica de Programación
 
-**Estudiante:** Miller Alexander Garzon
+**Estudiante:** Joseph Matius Contreras
 
 **Asignatura:** Lógica de Programación
 
@@ -14,8 +14,6 @@ Repositorio con los talleres desarrollados en la asignatura de Lógica de Progra
 
 | N.º | Taller | Contenido | Enlace |
 | --- | --- | --- | --- |
-| 1 | Fundamentos | Conceptos básicos de la lógica de programación | [Ver carpeta](./Talleres-logica-programacion/Taller-1-Fundamentos/) |
-| 2 | Algoritmos, pseudocódigo y diagramas | Construcción de algoritmos, pseudocódigo y diagramas de flujo | [Ver carpeta](./Talleres-logica-programacion/Taller-2-Algoritmos-Pseudoc%C3%B3digo-Diagramas-de-Flujo/) |
 | 3 | Manejo de arrays | Uso y recorrido de vectores y arreglos | [Ver archivo](./Talleres-logica-programacion/Taller-3-Manejo-Arrays.md) |
 | 4 | Tipos de datos en lógica de programación | Tipos de datos, variables y constantes | [Ver archivo](./Talleres-logica-programacion/Taller-4-Tipos-de-Datos-en-L%C3%B3gica-de-Programaci%C3%B3n.md) |
 | 5 | Pruebas de escritorio | Simulación paso a paso de algoritmos con tablas de memoria y pantalla | [Ver archivo](./Talleres-logica-programacion/Taller-5-Pruebas-Escritorio.md) |
